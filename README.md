@@ -172,25 +172,6 @@ dotnet run
 * Um número válido (ex.: 25)
 * Um texto inválido (ex.: vinte)
 
----
-
-## 📸 Evidências
-
-### Caminho Feliz
-
-Adicionar a captura de tela do sistema registrando uma idade válida.
-
-```markdown
-![Execução com Sucesso](./evidencia-sucesso.png)
-```
-
-### Caminho do Erro
-
-Adicionar a captura de tela mostrando a mensagem de erro amigável.
-
-```markdown
-![Execução com Erro Tratado](./evidencia-erro.png)
-```
 
 ---
 
